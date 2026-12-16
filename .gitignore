@@ -1,0 +1,20 @@
+# Set up on each computer by setup_innoclique.ps1 (not kept in Git)
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+# The server's run-time data: uploaded drawings, scans and generated projects (client files stay on their computer)
+generator/backend/data/
+# Run-time logs and the zips made by _export
+generator/backend/server_log.txt
+generator/backend/server_errors.txt
+generator/backend/photo_support_install.log
+_export/*.zip
+_export/*log*.txt
+# Client-derived files kept out of this public repository (they come with the project zip only)
+generator/backend/demo_projects/spurthi/
+cad-revit/samples/DSP-DCP-*
+cad-revit/samples/plant-room-test-scan.e57
+cad-revit/samples/synthetic-test-scan_1-Architectural.e57
+# The 3D model generator page built into the CAD/Revit site (cad-revit/3d) IS kept: the site runs from it as it is.
